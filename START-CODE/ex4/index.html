@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="layout">
+
+        <div class="sidebar">
+            <h1 class="logo">Dashboard</h1>
+            <nav>
+                <a href="#" class="active">Home</a>
+                <a href="#">Analytics</a>
+                <a href="#">Projects</a>
+                <a href="#">Tasks</a>
+                <a href="#">Settings</a>
+            </nav>
+            <div class="upgrade-box">
+                <h3>Upgrade to Pro</h3>
+                <p>Get access to all features</p>
+                <button>Upgrade Now</button>
+            </div>
+        </div>
+
+        <main class="main">
+            <div class="topbar">
+                <h2>Welcome back!</h2>
+                <div class="profile-mini">
+                    <span>Thoung Socheata</span>
+                    <img src="photo_2025-11-10_22-34-37.jpg" alt="Profile" width="40" height="40">
+                </div>
+            </div>
+
+            <!-- Center canvas: large white rounded dashboard card -->
+            <div class="canvas">
+                <section class="welcome">
+                    <div>
+                        <h2>Start your day right!</h2>
+                        <p>Check your daily tasks and schedule</p>
+                    </div>
+                    <img src="welcome.png" alt="Welcome illustration">
+                </section>
+
+                <div class="stats-grid grid">
+                    <div class="stat-card card">
+                        <h4>Recent Projects</h4>
+                        <ul>
+                            <li>Website Redesign</li>
+                            <li>Mobile App Development</li>
+                            <li>Marketing Campaign</li>
+                        </ul>
+                    </div>
+
+                    <div class="stat-card card">
+                        <h4>Skills</h4>
+                        <div class="tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>React</span>
+                            <span>Node.js</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-card card">
+                        <h4>Statistics</h4>
+                        <ul>
+                            <li>Completed Tasks: 12</li>
+                            <li>Pending Tasks: 5</li>
+                            <li>Total Projects: 7</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="courses-row">
+                    <div class="course-pill">Business English</div>
+                    <div class="course-pill">Phrasal Verbs</div>
+                    <div class="course-pill">Vocabulary</div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Right profile panel similar to the example dashboard -->
+        <aside class="right-panel">
+            <div class="profile-card">
+                <img src="photo_2025-11-10_22-34-37.jpg" alt="Anna" class="avatar">
+                <h3>Thoung Socheata</h3>
+                <p class="muted">Student</p>
+            </div>
+
+            <div class="levels card">
+                <h4>Language levels</h4>
+                <div class="lang">
+                    <span>English</span>
+                    <div class="progress-indicator">
+                        <div class="progress-bar" style="width:72%"></div>
+                    </div>
+                </div>
+                <div class="lang">
+                    <span>Vietnamese</span>
+                    <div class="progress-indicator">
+                        <div class="progress-bar" style="width:45%"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="reminders card">
+                <h4>Reminders</h4>
+                <ul>
+                    <li>Eng - Vocabulary test (Tomorrow)</li>
+                    <li>Send grammar homework (Fri)</li>
+                    <li>Vietnamese - final essay (Mon)</li>
+                </ul>
+            </div>
+        </aside>
+    </div>
+</body>
+
+</html>
